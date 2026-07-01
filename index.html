@@ -11,9 +11,11 @@
         h3 { color: #58a6ff; margin-bottom: 5px; }
         .subtitle { font-size: 1.2em; color: #e6edf3; font-weight: bold; margin-top: -10px; }
         .tag { background: #21262d; border: 1px solid #30363d; padding: 5px 12px; border-radius: 6px; display: inline-block; margin: 5px 3px; font-size: 14px; color: #e6edf3; font-weight: 500; }
+        .tag-mini { background: #1f6feb22; border: 1px solid #1f6feb; padding: 2px 8px; border-radius: 4px; display: inline-block; margin: 3px 2px; font-size: 12px; color: #58a6ff; }
         .section-tech { margin-bottom: 15px; }
         .section-tech p { margin-bottom: 5px; font-weight: bold; color: #8b949e; }
         .project { background: #161b22; border: 1px solid #30363d; padding: 20px; border-radius: 8px; margin-bottom: 15px; }
+        .project-techs { margin-top: 10px; }
         a { color: #58a6ff; text-decoration: none; }
         a:hover { text-decoration: underline; }
         ul { padding-left: 20px; }
@@ -66,18 +68,49 @@
     <h2>📂 Proyectos Destacados</h2>
     
     <div class="project">
-        <h3>BarberControl</h3>
-        <p>Plataforma integral para la gestión de barberías (Agendamiento, comisiones y analítica).</p>
+        <h3>Saas-API (Production Ready Monorepo)</h3>
+        <p>Plataforma SaaS completa y lista para producción estructurada como un monorepo eficiente. Cuenta con aislamiento de espacios de trabajo (Multi-Workspace RBAC), autenticación segura JWT y documentación interactiva.</p>
+        <div class="project-techs">
+            <span class="tag-mini">FastAPI (Python)</span>
+            <span class="tag-mini">React & Material UI</span>
+            <span class="tag-mini">Hexagonal Architecture</span>
+            <span class="tag-mini">PostgreSQL</span>
+            <span class="tag-mini">Zustand</span>
+            <span class="tag-mini">Docker</span>
+            <span class="tag-mini">GitHub Actions CI/CD</span>
+        </div>
     </div>
 
     <div class="project">
-        <h3>Fideliu</h3>
-        <p>Soluciones de fidelización y desarrollo de backend robusto.</p>
+        <h3>franchise-api</h3>
+        <p>API REST reactiva diseñada para la gestión integral de franquicias, sucursales y productos, priorizando la resiliencia y el desacoplamiento técnico a través de patrones de diseño limpios.</p>
+        <div class="project-techs">
+            <span class="tag-mini">Java</span>
+            <span class="tag-mini">Spring Boot WebFlux</span>
+            <span class="tag-mini">Arquitectura Hexagonal</span>
+            <span class="tag-mini">MongoDB</span>
+        </div>
     </div>
-    
+
     <div class="project">
-        <h3>Grydd & Mi Eslabón</h3>
-        <p>Desarrollo de microservicios, APIs asíncronas para flujos logísticos masivos y módulos de asignación inteligente de talento.</p>
+        <h3>Inventory_microservices</h3>
+        <p>Sistema distribuido basado en una arquitectura de microservicios para el control y gestión de inventarios, optimizando la comunicación independiente entre módulos.</p>
+        <div class="project-techs">
+            <span class="tag-mini">Java</span>
+            <span class="tag-mini">Spring Boot</span>
+            <span class="tag-mini">Microservicios</span>
+            <span class="tag-mini">Docker Compose</span>
+        </div>
+    </div>
+
+    <div class="project">
+        <h3>uber-go</h3>
+        <p>API REST de alto rendimiento construida para simular flujos de backend robustos optimizando el manejo de peticiones concurrentes.</p>
+        <div class="project-techs">
+            <span class="tag-mini">Go (Golang)</span>
+            <span class="tag-mini">Gin Web Framework</span>
+            <span class="tag-mini">PostgreSQL</span>
+        </div>
     </div>
 
     <h2>📫 ¿Cómo contactarme?</h2>
